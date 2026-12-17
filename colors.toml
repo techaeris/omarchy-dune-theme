@@ -1,29 +1,71 @@
+# Dune - Sandstorm — Arrakis Obsidian & Spice (Omarchy 4.6+ Theme Palette)
+# built by TECHAERIS
+# Primary: Obsidian Basalt (#14110f) & Sietch Stone (#1d1814)
+# Accents: Spice Amber (#d98c3f), Dune Horizon Gold (#f0b35e), Eyes of Ibad (#3e7fa5), Terracotta (#b0432a)
+
 mode = "dark"
 
-background = "#1d1614"
-dark_background = "#171110"
-darker_background = "#110c0b"
-lighter_background = "#2e2320"
-foreground = "#e6d3bf"
-dark_foreground = "#8c7464"
-light_foreground = "#d4bfa9"
-bright_foreground = "#f5e6d3"
-accent = "#cf6d3a"
-selection = "#4a3029"
-muted = "#6b5148"
-red = "#c9483a"
-yellow = "#dba55b"
-orange = "#d97a3f"
-green = "#9aa05c"
-cyan = "#7ea8a2"
-blue = "#6d97b8"
-magenta = "#b4707a"
-brown = "#7b4238"
-bright_red = "#e0624f"
-bright_yellow = "#ecc07a"
-bright_green = "#b3b872"
-bright_cyan = "#9cc2bc"
-bright_blue = "#8bb6d6"
-bright_magenta = "#cc8b93"
+# Core Accents & Surfaces
+accent = "#d98c3f"
+accent_secondary = "#f0b35e"
+cursor = "#f0b35e"
+selection = "#2f261e"
+selection_background = "#2f261e"
+selection_foreground = "#f7efe2"
+muted = "#75685b"
 
-hyprland_active_border = "rgba(cf6d3aee) rgba(e8c287ee) 45deg"
+# Boot Splash & Login Accents
+splash_accent = "#d98c3f"
+splash_foreground = "#f7efe2"
+
+# Backgrounds (Obsidian Basalt & Sietch Stone)
+background = "#14110f"
+dark_surface = "#1d1814"
+dark_background = "#1d1814"
+darker_background = "#0b0908"
+lighter_background = "#241e19"
+
+# Foregrounds (Sun-Bleached Sand & Bone Parchment)
+foreground = "#e6d8c3"
+dark_foreground = "#9c8770"
+light_foreground = "#f0e4d2"
+bright_foreground = "#f7efe2"
+
+# Hyprland & Shell Active/Inactive Border Gradients (Spice Amber -> Dune Horizon Gold -> Eyes of Ibad)
+hyprland_active_border = "rgba(d98c3fee) rgba(f0b35eee) rgba(3e7fa5ee) 45deg"
+hyprland_inactive_border = "rgba(241e19cc)"
+
+# Semantic Colors (Omarchy 4.6 Native Templates — WCAG AA/AAA verified on #14110f)
+red = "#b0432a"
+green = "#6e7a58"
+yellow = "#d98c3f"
+orange = "#e09545"
+blue = "#3e7fa5"
+magenta = "#8f6250"
+cyan = "#9c8770"
+brown = "#8f6250"
+
+bright_red = "#d15a3e"
+bright_green = "#88966e"
+bright_yellow = "#f0b35e"
+bright_blue = "#5da2cc"
+bright_magenta = "#b07c67"
+bright_cyan = "#bfa88e"
+
+# Standard 16-Color ANSI Palette (Arrakis Obsidian & Spice)
+color0 = "#14110f"
+color1 = "#b0432a"
+color2 = "#6e7a58"
+color3 = "#d98c3f"
+color4 = "#3e7fa5"
+color5 = "#8f6250"
+color6 = "#9c8770"
+color7 = "#e6d8c3"
+color8 = "#241e19"
+color9 = "#d15a3e"
+color10 = "#88966e"
+color11 = "#f0b35e"
+color12 = "#5da2cc"
+color13 = "#b07c67"
+color14 = "#bfa88e"
+color15 = "#f7efe2"

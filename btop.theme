@@ -1,0 +1,96 @@
+# Dune - Sandstorm — Arrakis Obsidian & Spice btop Theme
+# Obsidian Basalt, Sietch Stone, Spice Amber, Dune Horizon Gold & Eyes of Ibad
+
+# Main background
+theme[main_bg]="#14110f"
+
+# Main text color
+theme[main_fg]="#e6d8c3"
+
+# Title color for boxes
+theme[title]="#f7efe2"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#f0b35e"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#2f261e"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#f7efe2"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#75685b"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#e6d8c3"
+
+# Background color of the percentage meters
+theme[meter_bg]="#241e19"
+
+# Misc colors for processes box
+theme[proc_misc]="#9c8770"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#d98c3f"
+theme[mem_box]="#5da2cc"
+theme[net_box]="#88966e"
+theme[proc_box]="#9c8770"
+
+# Box divider line and small boxes line color
+theme[div_line]="#2f261e"
+
+# Temperature graph color (Oasis Moss -> Spice Amber -> Bright Terracotta)
+theme[temp_start]="#88966e"
+theme[temp_mid]="#d98c3f"
+theme[temp_end]="#d15a3e"
+
+# CPU graph colors (Eyes of Ibad -> Spice Amber -> Dune Horizon Gold)
+theme[cpu_start]="#5da2cc"
+theme[cpu_mid]="#d98c3f"
+theme[cpu_end]="#f0b35e"
+
+# Mem/Disk free meter
+theme[free_start]="#6e7a58"
+theme[free_mid]="#88966e"
+theme[free_end]="#bfa88e"
+
+# Mem/Disk cached meter
+theme[cached_start]="#3e7fa5"
+theme[cached_mid]="#5da2cc"
+theme[cached_end]="#bfa88e"
+
+# Mem/Disk available meter
+theme[available_start]="#d98c3f"
+theme[available_mid]="#f0b35e"
+theme[available_end]="#d15a3e"
+
+# Mem/Disk used meter (Melange Blue -> Spice Amber -> Terracotta)
+theme[used_start]="#5da2cc"
+theme[used_mid]="#d98c3f"
+theme[used_end]="#b0432a"
+
+# Download graph colors (Spice Amber -> Dune Horizon Gold -> Bright Terracotta)
+theme[download_start]="#d98c3f"
+theme[download_mid]="#f0b35e"
+theme[download_end]="#d15a3e"
+
+# Upload graph colors (Eyes of Ibad -> Bright Melange Blue -> Light Sandstone)
+theme[upload_start]="#3e7fa5"
+theme[upload_mid]="#5da2cc"
+theme[upload_end]="#bfa88e"
+
+# Process box color gradient
+theme[process_start]="#5da2cc"
+theme[process_mid]="#d98c3f"
+theme[process_end]="#d15a3e"
+
+# Graph gradient colors
+theme[gradient_color_0]="#14110f"
+theme[gradient_color_1]="#1d1814"
+theme[gradient_color_2]="#241e19"
+theme[gradient_color_3]="#2f261e"
+theme[gradient_color_4]="#3e7fa5"
+theme[gradient_color_5]="#d98c3f"
+theme[gradient_color_6]="#f0b35e"
+theme[gradient_color_7]="#f7efe2"

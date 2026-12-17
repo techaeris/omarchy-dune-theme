@@ -1,0 +1,126 @@
+# Dune - Sandstorm — Omarchy 4.6 Shell Theme (Bar, Launcher, Menus, Notifications, Lockscreen, OSD)
+# Obsidian Basalt & Sietch Stone surfaces, Sun-Bleached Sand typography,
+# Spice Amber & Dune Horizon Gold accents, Deep Canyon Shadow selections, and Terracotta alerts.
+
+[bar]
+background       = "#14110f"
+background-alpha = 0.94
+text             = "#e6d8c3"
+active           = "#d98c3f"
+scale-with-font  = true
+size-horizontal  = 26
+size-vertical    = 28
+
+[hyprland]
+active-border            = "rgba(d98c3fee) rgba(f0b35eee) rgba(3e7fa5ee) 45deg"
+active-border-foreground = "rgba(d98c3fee) rgba(f0b35eee) 45deg"
+
+[controls]
+normal-color        = "#e6d8c3"
+normal-fill-alpha   = 0.05
+normal-border       = "#75685b"
+normal-border-width = 1
+normal-border-alpha = 0.40
+
+hover-cursor-color        = "#f0b35e"
+hover-cursor-fill-alpha   = 0.12
+hover-cursor-border       = "#d98c3f"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.58
+
+focus-color        = "#d98c3f"
+focus-fill-alpha   = 0.14
+focus-border       = "#f0b35e"
+focus-border-width = 1
+focus-border-alpha = 0.68
+
+selected-color        = "#2f261e"
+selected-fill-alpha   = 0.68
+selected-border       = "#d98c3f"
+selected-border-width = 1
+selected-border-alpha = 0.85
+
+pressed-fill-alpha   = 0.30
+selection-fill-alpha = 0.54
+
+[popups]
+background       = "#1d1814"
+background-alpha = 0.96
+text             = "#e6d8c3"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+
+[tooltip]
+background       = "#1d1814"
+background-alpha = 0.97
+text             = "#f7efe2"
+border           = "hyprland.active-border-foreground"
+border-alpha     = 1.0
+
+[notifications]
+background       = "#1d1814"
+background-alpha = 0.96
+text             = "#e6d8c3"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+countdown        = "#d98c3f"
+
+[launcher]
+background                = "#14110f"
+background-alpha          = 0.96
+text                      = "#e6d8c3"
+border                    = "hyprland.active-border"
+border-alpha              = 1.0
+scrim                     = "#0b0908"
+scrim-alpha               = 0.68
+selected-background       = "#2f261e"
+selected-background-alpha = 0.74
+selected-text             = "#f7efe2"
+selected-border           = "#d98c3f"
+selected-border-alpha     = 0.85
+
+[menu]
+background                = "#14110f"
+background-alpha          = 0.96
+text                      = "#e6d8c3"
+border                    = "hyprland.active-border-foreground"
+border-alpha              = 1.0
+scrim                     = "#0b0908"
+scrim-alpha               = 0.68
+selected-background       = "#2f261e"
+selected-background-alpha = 0.74
+selected-text             = "#f7efe2"
+selected-border           = "#f0b35e"
+selected-border-alpha     = 0.78
+
+[polkit]
+background       = "#1d1814"
+background-alpha = 0.98
+text             = "#e6d8c3"
+text-error       = "#d15a3e"
+border           = "hyprland.active-border"
+border-error     = "#b0432a"
+border-alpha     = 1.0
+scrim            = "#0b0908"
+scrim-alpha      = 0.72
+accent           = "#d98c3f"
+
+[lock]
+background       = "#14110f"
+background-alpha = 0.88
+text             = "#f7efe2"
+placeholder      = "#75685b"
+text-error       = "#d15a3e"
+border           = "rgba(d98c3fee) rgba(f0b35eee) 45deg"
+border-active    = "hyprland.active-border"
+border-error     = "#b0432a"
+border-alpha     = 1.0
+selection        = "#d98c3f"
+selection-alpha  = 0.45
+
+[image-picker]
+text                    = "#e6d8c3"
+selected-border         = "#d98c3f"
+selected-border-alpha   = 1.0
+unselected-border       = "#75685b"
+unselected-border-alpha = 0.40

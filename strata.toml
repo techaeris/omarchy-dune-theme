@@ -1,0 +1,21 @@
+# Dune - Sandstorm — Custom Strata File Manager Palette
+# Strata follows Omarchy live via ~/.config/strata/settings.toml (mode = "omarchy"),
+# and this standalone palette registers "Dune - Sandstorm" in Strata's Your Themes library.
+
+[[themes]]
+id = "dune-sandstorm"
+name = "Dune - Sandstorm"
+background = "#14110f"
+surface = "#1d1814"
+text = "#e6d8c3"
+accent = "#d98c3f"
+danger = "#d15a3e"
+muted = "#241e19"
+highlight = "#2f261e"
+border = "#75685b"
+dim_text = "#9c8770"
+syntax_keyword = "#d98c3f"
+syntax_string = "#88966e"
+syntax_constant = "#f0b35e"
+syntax_type = "#5da2cc"
+syntax_preprocessor = "#d15a3e"

@@ -1,0 +1,55 @@
+/* Dune - Sandstorm — GTK 3 & GTK 4 Arrakis Obsidian & Spice Palette */
+@define-color background #14110f;
+@define-color surface #1d1814;
+@define-color raised_surface #241e19;
+@define-color canyon_shadow #2f261e;
+@define-color foreground #e6d8c3;
+@define-color bone_parchment #f7efe2;
+@define-color weathered_sandstone #75685b;
+@define-color warm_sandstone #9c8770;
+@define-color light_sandstone #bfa88e;
+@define-color spice_amber #d98c3f;
+@define-color horizon_gold #f0b35e;
+@define-color eyes_of_ibad #3e7fa5;
+@define-color melange_blue #5da2cc;
+@define-color oasis_moss #6e7a58;
+@define-color bright_moss #88966e;
+@define-color terracotta #b0432a;
+@define-color bright_terracotta #d15a3e;
+
+@define-color window_bg_color @background;
+@define-color window_fg_color @foreground;
+@define-color view_bg_color @background;
+@define-color view_fg_color @foreground;
+@define-color sidebar_bg_color @surface;
+@define-color sidebar_fg_color @foreground;
+@define-color headerbar_bg_color @surface;
+@define-color headerbar_fg_color @bone_parchment;
+@define-color headerbar_border_color alpha(@spice_amber, 0.24);
+@define-color card_bg_color @raised_surface;
+@define-color card_fg_color @foreground;
+@define-color popover_bg_color @surface;
+@define-color popover_fg_color @foreground;
+@define-color dialog_bg_color @surface;
+@define-color dialog_fg_color @foreground;
+
+@define-color accent_bg_color @spice_amber;
+@define-color accent_fg_color @background;
+@define-color accent_color @horizon_gold;
+@define-color destructive_bg_color @terracotta;
+@define-color destructive_fg_color @bone_parchment;
+@define-color success_bg_color @oasis_moss;
+@define-color success_fg_color @bone_parchment;
+@define-color warning_bg_color @horizon_gold;
+@define-color warning_fg_color @background;
+@define-color error_bg_color @bright_terracotta;
+@define-color error_fg_color @bone_parchment;
+
+@define-color theme_fg_color @foreground;
+@define-color theme_text_color @foreground;
+@define-color theme_bg_color @background;
+@define-color theme_base_color @background;
+@define-color theme_selected_bg_color @canyon_shadow;
+@define-color theme_selected_fg_color @bone_parchment;
+@define-color insensitive_fg_color @weathered_sandstone;
+@define-color borders alpha(@spice_amber, 0.24);

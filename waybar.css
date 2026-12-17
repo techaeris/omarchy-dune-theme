@@ -1,0 +1,11 @@
+/* Dune - Sandstorm — Waybar Arrakis Obsidian & Spice Palette */
+@define-color background #14110f;
+@define-color surface #1d1814;
+@define-color foreground #e6d8c3;
+@define-color bright_foreground #f7efe2;
+@define-color accent #d98c3f;
+@define-color accent_secondary #f0b35e;
+@define-color selection #2f261e;
+@define-color muted #75685b;
+@define-color critical #d15a3e;
+@define-color border #241e19;

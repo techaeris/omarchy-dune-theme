@@ -1,11 +1,5 @@
-# OS & editor junk
 .DS_Store
-Thumbs.db
-.directory
-
-# Backups & temporary files
+__pycache__/
+*.pyc
 *.bak
-*.tmp
-*.swp
-*.swo
-*~
+source-art/
