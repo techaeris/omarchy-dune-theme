@@ -251,6 +251,20 @@ fastfetch
 omarchy branding about ~/.config/fastfetch/dune-moons.txt
 ```
 
+### Custom ASCII Screensaver
+
+A custom Arrakis Obsidian & Spice UTF-8 block-art screensaver in [`screensaver/screensaver.txt`](screensaver/screensaver.txt) featuring the twin moons of Arrakis, a sweeping desert dune horizon, and bold **`DUNE`** block typography sized cleanly for Omarchy 4.6+'s native screensaver without wrapping.
+
+<div align="center">
+  <img src="assets/screensaver-preview.webp" alt="Dune — Arrakis Obsidian & Spice Custom ASCII Screensaver Preview" width="100%" />
+</div>
+
+```bash
+mkdir -p ~/.config/omarchy/branding
+cp screensaver/screensaver.txt ~/.config/omarchy/branding/screensaver.txt
+omarchy launch screensaver force
+```
+
 ---
 
 ## Installation
