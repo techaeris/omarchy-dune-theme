@@ -291,6 +291,14 @@ omarchy-theme-set dune-sandstorm
 - Press **`Super + Ctrl + Space`** to open Omarchy's visual background carousel switcher.
 - Run **`omarchy theme bg next`** to cycle through all 33 high-DPI wallpapers.
 
+### Using Tern?
+
+This theme works automatically with **[Omarchy for Tern](https://github.com/acrogenesis/tern-omarchy)** by [@acrogenesis](https://github.com/acrogenesis). Install the plugin once inside Tern and it will sync your tabs, sidebar, cursor, selection, and all 16 ANSI colors live whenever you switch Omarchy themes:
+
+```bash
+tern plugin install github.com/acrogenesis/tern-omarchy
+```
+
 ---
 
 ## Artwork Attribution & Credits
