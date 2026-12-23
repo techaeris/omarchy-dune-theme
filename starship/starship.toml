@@ -1,0 +1,44 @@
+# Dune - Sandstorm — Starship Prompt
+# Minimal prompt mapped to the Dune - Sandstorm palette
+# Palette: Base (#14110F) | Border (#2F261E) | Muted (#9C8770) |
+#          Foreground (#E6D8C3) | Accent (#D98C3F) | Critical (#D15A3E)
+
+add_newline = true
+command_timeout = 200
+format = "$directory$git_branch$git_status$cmd_duration$character"
+
+[character]
+success_symbol = "[❯](bold #D98C3F)"
+error_symbol = "[❯](dimmed #9C8770)"
+
+[directory]
+style = "#9C8770"
+truncation_length = 2
+truncation_symbol = "…/"
+repo_root_style = "bold #9C8770"
+repo_root_format = "[$repo_root]($repo_root_style)[$path]($style)[$read_only]($read_only_style) "
+read_only = " 󰌾"
+read_only_style = "#D15A3E"
+
+[git_branch]
+format = "[$branch]($style) "
+style = "#E6D8C3"
+
+[git_status]
+format = '[$all_status$ahead_behind]($style)'
+style = "#E6D8C3"
+modified = "[●](#D98C3F) "
+untracked = "[?](#D98C3F) "
+deleted = "[×](#D15A3E) "
+conflicted = "[!](#D15A3E bold) "
+staged = "[+](#E6D8C3) "
+renamed = "[»](#E6D8C3) "
+ahead = "[⇡${count}](#E6D8C3) "
+behind = "[⇣${count}](#9C8770) "
+diverged = "[⇕⇡${ahead_count}⇣${behind_count}](#D98C3F) "
+up_to_date = ""
+stashed = ""
+
+[cmd_duration]
+min_time = 2_000
+format = "[$duration](#9C8770) "
